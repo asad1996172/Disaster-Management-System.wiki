@@ -7,4 +7,3 @@
     * Express and Node are dependent on each other.. Learn Node first
     * React and MongoDB are separate so learn them at any time
     * React can be challenging so do some research
-* 
